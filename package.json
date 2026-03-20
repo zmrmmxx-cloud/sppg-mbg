@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "node server.js",
+    "start-php": "php -S localhost:8000 Index.php"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  }
+}
